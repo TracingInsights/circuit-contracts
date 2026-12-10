@@ -1,0 +1,9 @@
+{
+  "name": "circuit-contracts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "bun src/sync.ts",
+    "test": "bun test"
+  }
+}

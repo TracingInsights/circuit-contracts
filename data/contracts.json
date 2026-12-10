@@ -1,0 +1,502 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-10",
+  "source": "English Wikipedia, \"Formula One\" article, section \"Contracted Grands Prix\" (https://en.wikipedia.org/wiki/Formula_One#Contracted_Grands_Prix), checked against the cited announcements on 2026-12-10",
+  "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+  "contracts": [
+    {
+      "id": "nld",
+      "name": "Dutch Grand Prix",
+      "expiry": 2026,
+      "status": "Final Year",
+      "type": "Permanent",
+      "lat": 52.3888,
+      "lng": 4.5409,
+      "notes": "Final F1 weekend at Zandvoort in 2026. Bowing out after one-year extension.",
+      "wikipedia": {
+        "grandPrix": "Dutch Grand Prix",
+        "circuit": "Circuit Zandvoort"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-celebrate-final-dutch-grand-prix-in-2026-after-one-year.7EYLHSMGIJyqefI5tMjLrZ",
+        "title": "Formula 1 to celebrate final Dutch Grand Prix in 2026 after one-year extension confirmed for Zandvoort",
+        "date": "4 December 2024"
+      }
+    },
+    {
+      "id": "prt",
+      "name": "Portuguese Grand Prix",
+      "expiry": 2028,
+      "status": "New",
+      "type": "Permanent",
+      "lat": 37.2313,
+      "lng": -8.6283,
+      "notes": "Returns to calendar in 2027 as part of a new two-year deal.",
+      "wikipedia": {
+        "grandPrix": "Portuguese Grand Prix",
+        "circuit": "Algarve International Circuit"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-return-to-portugal-in-2027-and-2028.6kRRgAnvEoGiOkJMkzp1Cr",
+        "title": "Formula 1 to return to Portugal in 2027 and 2028",
+        "date": "16 December 2025"
+      }
+    },
+    {
+      "id": "mex",
+      "name": "Mexican Grand Prix",
+      "expiry": 2028,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 19.4061,
+      "lng": -99.0925,
+      "notes": "Future secured for three years in April 2025 despite no local driver.",
+      "wikipedia": {
+        "grandPrix": "Mexico City Grand Prix",
+        "circuit": "Autódromo Hermanos Rodríguez"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-mexico-city-until-2028-with-new-three-year-extension.5ulR004lsElEueJ1pZQnJV",
+        "title": "Formula 1 to race in Mexico City until 2028 with new three year extension",
+        "date": "30 April 2025"
+      }
+    },
+    {
+      "id": "sgp",
+      "name": "Singapore Grand Prix",
+      "expiry": 2028,
+      "status": "Standard",
+      "type": "Street",
+      "lat": 1.2915,
+      "lng": 103.8639,
+      "notes": "Original night race has a deal until 2028 from a 2022 extension.",
+      "wikipedia": {
+        "grandPrix": "Singapore Grand Prix",
+        "circuit": "Marina Bay Street Circuit"
+      },
+      "source": {
+        "url": "https://www.usatoday.com/story/sports/motor/formula1/2022/01/27/f1-signs-7-year-contract-extension-with-singapore-grand-prix/49726135/",
+        "title": "F1 signs 7-year contract extension with Singapore Grand Prix",
+        "date": "27 January 2022"
+      }
+    },
+    {
+      "id": "jpn",
+      "name": "Japanese Grand Prix",
+      "expiry": 2029,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 34.8417,
+      "lng": 136.5389,
+      "notes": "Suzuka signed a five-year contract extension in 2024.",
+      "wikipedia": {
+        "grandPrix": "Japanese Grand Prix",
+        "circuit": "Suzuka International Racing Course"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article.formula-1-to-race-in-japan-until-2029-after-new-five-year-extension.7yAlDYf8uDZBUBZn5fBcLx.html",
+        "title": "Formula 1 renews Suzuka contract until 2029",
+        "date": "9 December 2021"
+      }
+    },
+    {
+      "id": "chn",
+      "name": "Chinese Grand Prix",
+      "expiry": 2030,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 31.3389,
+      "lng": 121.2197,
+      "notes": "Shanghai agreed a new five-year deal in Dec 2024.",
+      "wikipedia": {
+        "grandPrix": "Chinese Grand Prix",
+        "circuit": "Shanghai International Circuit"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-shanghai-until-2030-with-new-five-year-extension.773NjupGSMZ1sBQZUfTgY3",
+        "title": "Formula 1 to race in Shanghai until 2030 with new five-year extension",
+        "date": "6 December 2024"
+      }
+    },
+    {
+      "id": "aze",
+      "name": "Azerbaijan Grand Prix",
+      "expiry": 2030,
+      "status": "Standard",
+      "type": "Street",
+      "lat": 40.3725,
+      "lng": 49.8533,
+      "notes": "Four-year extension signed in Sept 2025.",
+      "wikipedia": {
+        "grandPrix": "Azerbaijan Grand Prix",
+        "circuit": "Baku City Circuit"
+      },
+      "source": {
+        "url": "https://www.autosport.com/f1/news/azerbaijan-grand-prix-nets-f1-contract-extension-until-2030/10760922",
+        "title": "Azerbaijan GP secures F1 contract extension until 2030",
+        "date": "20 September 2025"
+      }
+    },
+    {
+      "id": "uae",
+      "name": "Abu Dhabi Grand Prix",
+      "expiry": 2030,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 24.4672,
+      "lng": 54.6031,
+      "notes": "Long-term deal signed during the controversial 2021 season finale.",
+      "wikipedia": {
+        "grandPrix": "Abu Dhabi Grand Prix",
+        "circuit": "Yas Marina Circuit"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article.formula-1-renews-abu-dhabi-grand-prix-contract-until-2030.4oNR96dTUunnErAiruurFd.html",
+        "title": "Formula 1 renews Abu Dhabi Grand Prix contract until 2030",
+        "date": "9 December 2021"
+      }
+    },
+    {
+      "id": "sau",
+      "name": "Saudi Arabian Grand Prix",
+      "expiry": 2030,
+      "status": "Standard",
+      "type": "Street",
+      "lat": 21.6319,
+      "lng": 39.1044,
+      "notes": "10-year deal starting from 2021. Potential future move to Qiddiya.",
+      "wikipedia": {
+        "grandPrix": "Saudi Arabian Grand Prix",
+        "circuit": "Jeddah Corniche Circuit"
+      },
+      "source": {
+        "url": "https://racer.com/2023/01/19/jeddah-expects-to-host-f1-race-until-qiddiya-circuit-is-ready-in-2027/",
+        "title": "Jeddah expects to host F1 race until Qiddiya circuit is ready in 2027",
+        "date": "19 January 2023"
+      }
+    },
+    {
+      "id": "bel",
+      "name": "Belgian Grand Prix",
+      "expiry": 2031,
+      "status": "Rotation",
+      "type": "Permanent",
+      "lat": 50.4372,
+      "lng": 5.9713,
+      "notes": "Part of rotation plan; will not hold races in 2028 or 2030.",
+      "wikipedia": {
+        "grandPrix": "Belgian Grand Prix",
+        "circuit": "Circuit de Spa-Francorchamps"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-announces-multi-year-extension-with-the-belgian-grand-prix.7FR5zJUgLAB7htZrRQUB07",
+        "title": "Formula 1 announces multi-year extension with the Belgian Grand Prix",
+        "date": "8 January 2025"
+      }
+    },
+    {
+      "id": "ita",
+      "name": "Italian Grand Prix",
+      "expiry": 2031,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 45.6206,
+      "lng": 9.2894,
+      "notes": "Monza stay confirmed until 2031 in Nov 2024.",
+      "wikipedia": {
+        "grandPrix": "Italian Grand Prix",
+        "circuit": "Monza Circuit"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-monza-until-2031-with-new-six-year-extension.1ICunI10PkuvLwuozkjxQ8",
+        "title": "F1 News: Formula 1 to race in Monza until 2031 with new six year extension",
+        "date": "27 November 2024"
+      }
+    },
+    {
+      "id": "tur",
+      "name": "Turkish Grand Prix",
+      "expiry": 2031,
+      "status": "New",
+      "type": "Permanent",
+      "lat": 40.9517,
+      "lng": 29.405,
+      "notes": "Istanbul Park returns in 2027 on a five-year deal agreed in April 2026.",
+      "wikipedia": {
+        "grandPrix": "Turkish Grand Prix",
+        "circuit": "Istanbul Park"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-returns-to-turkeys-istanbul-park-from-2027-as-part-of-new-five-year-agreement.1I7OZGeDPoC6Vysv3iqadY",
+        "title": "F1 returns to Turkey's Istanbul Park from 2027",
+        "date": null
+      }
+    },
+    {
+      "id": "esp_ba",
+      "name": "Barcelona Grand Prix",
+      "expiry": 2032,
+      "status": "Rotation",
+      "type": "Permanent",
+      "lat": 41.5687,
+      "lng": 2.2567,
+      "notes": "Barcelona circuit stays via rotation (2026, 28, 30, 32).",
+      "wikipedia": {
+        "grandPrix": "Barcelona-Catalunya Grand Prix",
+        "circuit": "Circuit de Barcelona-Catalunya"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/f1-announces-multi-year-extension-with-the-circuit-de-barcelona-catalunya-to.34PBcnuzB9vYVzFIwdEgf4",
+        "title": "F1 announces multi-year extension with the Circuit de Barcelona-Catalunya to race in rotation with Circuit de Spa-Francorchamps",
+        "date": "16 February 2026"
+      }
+    },
+    {
+      "id": "hun",
+      "name": "Hungarian Grand Prix",
+      "expiry": 2032,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 47.5817,
+      "lng": 19.2506,
+      "notes": "Hungaroring secured until 2032 following significant circuit upgrades.",
+      "wikipedia": {
+        "grandPrix": "Hungarian Grand Prix",
+        "circuit": "Hungaroring"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article.formula-1-to-race-in-hungary-until-2032.hKn4fTq1yH00eDOYi3Pbg.html",
+        "title": "Formula 1 to race in Hungary until 2032",
+        "date": "22 July 2023"
+      }
+    },
+    {
+      "id": "qat",
+      "name": "Qatar Grand Prix",
+      "expiry": 2032,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 25.49,
+      "lng": 51.4542,
+      "notes": "10-year deal started in 2023 after 2021 debut and World Cup break.",
+      "wikipedia": {
+        "grandPrix": "Qatar Grand Prix",
+        "circuit": "Lusail International Circuit"
+      },
+      "source": {
+        "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-to-hold-first-qatar-grand-prix-at-losail-this-november",
+        "title": "F1 to hold first Qatar Grand Prix at Losail this November",
+        "date": "30 September 2021"
+      }
+    },
+    {
+      "id": "gbr",
+      "name": "British Grand Prix",
+      "expiry": 2034,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 52.0733,
+      "lng": -1.0148,
+      "notes": "Silverstone signed a 10-year extension in Feb 2024.",
+      "wikipedia": {
+        "grandPrix": "British Grand Prix",
+        "circuit": "Silverstone Circuit"
+      },
+      "source": {
+        "url": "https://www.silverstone.co.uk/news/silverstone-confirmed-home-formula-1-british-grand-prix-until-2034",
+        "title": "Silverstone confirmed as host of the Formula 1 British Grand Prix until 2034",
+        "date": "8 February 2024"
+      }
+    },
+    {
+      "id": "usa_au",
+      "name": "United States Grand Prix",
+      "expiry": 2034,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 30.1339,
+      "lng": -97.6411,
+      "notes": "Austin's COTA signed a new long-term deal in 2025.",
+      "wikipedia": {
+        "grandPrix": "United States Grand Prix",
+        "circuit": "Circuit of the Americas"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-announces-extension-of-the-united-states-grand-prix-through-2034.1Qxc1oXyrxaSVLKn2IPvRu",
+        "title": "Formula 1 announces expansion of the United States Grand Prix through 2034",
+        "date": "19 October 2025"
+      }
+    },
+    {
+      "id": "mco",
+      "name": "Monaco Grand Prix",
+      "expiry": 2035,
+      "status": "Standard",
+      "type": "Street",
+      "lat": 43.7347,
+      "lng": 7.4206,
+      "notes": "Iconic race secured until 2035; gave up traditional May slot.",
+      "wikipedia": {
+        "grandPrix": "Monaco Grand Prix",
+        "circuit": "Circuit de Monaco"
+      },
+      "source": {
+        "url": "https://www.bbc.com/sport/formula1/articles/c36k1wpk6wgo",
+        "title": "Monaco Grand Prix contract extended until 2035 by Formula 1",
+        "date": "5 September 2025"
+      }
+    },
+    {
+      "id": "can",
+      "name": "Canadian Grand Prix",
+      "expiry": 2035,
+      "status": "Standard",
+      "type": "Street",
+      "lat": 45.5016,
+      "lng": -73.5281,
+      "notes": "Bumper deal extension revealed in 2025.",
+      "wikipedia": {
+        "grandPrix": "Canadian Grand Prix",
+        "circuit": "Circuit Gilles Villeneuve"
+      },
+      "source": {
+        "url": "https://www.cbc.ca/sports/canadian-grand-prix-jean-philippe-paradis-event-future-montreal-1.7562655",
+        "title": "Canadian Grand Prix signs Formula One contract extension through 2035",
+        "date": null
+      }
+    },
+    {
+      "id": "esp_ma",
+      "name": "Spanish Grand Prix",
+      "expiry": 2035,
+      "status": "New",
+      "type": "Street",
+      "lat": 40.4653,
+      "lng": -3.6153,
+      "notes": "New street circuit debut in 2026 with 10-year deal in Madrid.",
+      "wikipedia": {
+        "grandPrix": "Spanish Grand Prix",
+        "circuit": "Madring"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/madrid-formula-1-calendar-2026-spanish-grand-prix.rKwSPJ74MczwzDhHVxdQz",
+        "title": "Madrid to join Formula 1 calendar from 2026 in new long-term deal",
+        "date": "23 January 2024"
+      }
+    },
+    {
+      "id": "bra",
+      "name": "Brazilian Grand Prix",
+      "expiry": 2035,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": -23.7011,
+      "lng": -46.6972,
+      "notes": "Interlagos signed a five-year extension through 2035 in Nov 2026.",
+      "wikipedia": {
+        "grandPrix": "São Paulo Grand Prix",
+        "circuit": "Interlagos Circuit"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-sao-paulo-through-to-2035-following-new-five-year-contract-extension.3RBVXeLDp6NMDUQSAIX8TL",
+        "title": "Formula 1 to race in Sao Paulo through to 2035 following new five-year contract extension",
+        "date": "7 November 2026"
+      }
+    },
+    {
+      "id": "bhr",
+      "name": "Bahrain Grand Prix",
+      "expiry": 2036,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 26.0325,
+      "lng": 50.5106,
+      "notes": "Holds one of the longest ongoing deals in F1 history.",
+      "wikipedia": {
+        "grandPrix": "Bahrain Grand Prix",
+        "circuit": "Bahrain International Circuit"
+      },
+      "source": {
+        "url": "https://www.espn.co.uk/f1/story/_/id/33265777/bahrain-grand-prix-signs-new-deal-remain-f1-2036",
+        "title": "Bahrain Grand Prix to remain in F1 until 2036",
+        "date": "11 February 2022"
+      }
+    },
+    {
+      "id": "aus",
+      "name": "Australian Grand Prix",
+      "expiry": 2037,
+      "status": "Standard",
+      "type": "Street",
+      "lat": -37.8497,
+      "lng": 144.9683,
+      "notes": "Two more years added in Dec 2022 run the Melbourne deal to 2037.",
+      "wikipedia": {
+        "grandPrix": "Australian Grand Prix",
+        "circuit": "Albert Park Circuit"
+      },
+      "source": {
+        "url": "https://www.premier.vic.gov.au/melbourne-formula-1-drivers-seat-until-2037",
+        "title": "Melbourne In The Formula 1 Driver's Seat Until 2037",
+        "date": "15 December 2022"
+      }
+    },
+    {
+      "id": "usa_lv",
+      "name": "Las Vegas Grand Prix",
+      "expiry": 2037,
+      "status": "Standard",
+      "type": "Street",
+      "lat": 36.1099,
+      "lng": -115.1622,
+      "notes": "Joined in 2023. A 10-year extension in June 2026 runs the deal through 2037.",
+      "wikipedia": {
+        "grandPrix": "Las Vegas Grand Prix",
+        "circuit": "Las Vegas Strip Circuit"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/f1-to-race-in-las-vegas-through-2037-following-new-10-year-extension.5I6G8MKSr2U2rabMaZP10R",
+        "title": "F1 to race in Las Vegas through 2037 following new 10-year extension",
+        "date": "4 June 2026"
+      }
+    },
+    {
+      "id": "aut",
+      "name": "Austrian Grand Prix",
+      "expiry": 2041,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 47.2197,
+      "lng": 14.7647,
+      "notes": "Bumper new deal agreed at the 2025 edition.",
+      "wikipedia": {
+        "grandPrix": "Austrian Grand Prix",
+        "circuit": "Red Bull Ring"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-austria-through-to-2041-with-new-extension.HgOK1qQjX444utFdp1A6J",
+        "title": "Formula 1 to race in Austria through to 2041 with new extension",
+        "date": "29 June 2025"
+      }
+    },
+    {
+      "id": "usa_mi",
+      "name": "Miami Grand Prix",
+      "expiry": 2041,
+      "status": "Standard",
+      "type": "Street",
+      "lat": 25.9581,
+      "lng": -80.2389,
+      "notes": "Joined in 2022. A 10-year extension in May 2025 runs the deal to 2041.",
+      "wikipedia": {
+        "grandPrix": "Miami Grand Prix",
+        "circuit": "Miami International Autodrome"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-miami-until-2041-as-new-extension-agreed.6rJEbQ5yl00iLsHLTtYoEV",
+        "title": "Formula 1 to race in Miami until 2041 as new extension agreed",
+        "date": "2 May 2025"
+      }
+    }
+  ]
+}
