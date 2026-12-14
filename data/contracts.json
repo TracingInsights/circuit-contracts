@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "updated": "2026-12-10",
+  "version": "1.0.1",
+  "updated": "2026-12-14",
   "source": "English Wikipedia, \"Formula One\" article, section \"Contracted Grands Prix\" (https://en.wikipedia.org/wiki/Formula_One#Contracted_Grands_Prix), checked against the cited announcements on 2026-12-10",
   "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
   "contracts": [
@@ -135,25 +135,6 @@
         "url": "https://www.autosport.com/f1/news/azerbaijan-grand-prix-nets-f1-contract-extension-until-2030/10760922",
         "title": "Azerbaijan GP secures F1 contract extension until 2030",
         "date": "20 September 2025"
-      }
-    },
-    {
-      "id": "uae",
-      "name": "Abu Dhabi Grand Prix",
-      "expiry": 2030,
-      "status": "Standard",
-      "type": "Permanent",
-      "lat": 24.4672,
-      "lng": 54.6031,
-      "notes": "Long-term deal signed during the controversial 2021 season finale.",
-      "wikipedia": {
-        "grandPrix": "Abu Dhabi Grand Prix",
-        "circuit": "Yas Marina Circuit"
-      },
-      "source": {
-        "url": "https://www.formula1.com/en/latest/article.formula-1-renews-abu-dhabi-grand-prix-contract-until-2030.4oNR96dTUunnErAiruurFd.html",
-        "title": "Formula 1 renews Abu Dhabi Grand Prix contract until 2030",
-        "date": "9 December 2021"
       }
     },
     {
@@ -458,6 +439,25 @@
         "url": "https://www.formula1.com/en/latest/article/f1-to-race-in-las-vegas-through-2037-following-new-10-year-extension.5I6G8MKSr2U2rabMaZP10R",
         "title": "F1 to race in Las Vegas through 2037 following new 10-year extension",
         "date": "4 June 2026"
+      }
+    },
+    {
+      "id": "uae",
+      "name": "Abu Dhabi Grand Prix",
+      "expiry": 2040,
+      "status": "Standard",
+      "type": "Permanent",
+      "lat": 24.4672,
+      "lng": 54.6031,
+      "notes": "Deal extended to 2040 (announced 6 December 2026).",
+      "wikipedia": {
+        "grandPrix": "Abu Dhabi Grand Prix",
+        "circuit": "Yas Marina Circuit"
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47",
+        "title": "Formula 1 to race in Abu Dhabi through 2040",
+        "date": "6 December 2026"
       }
     },
     {
